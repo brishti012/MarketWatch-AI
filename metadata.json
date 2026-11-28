@@ -1,0 +1,6 @@
+{
+  "name": "MarketWatch AI",
+  "description": "Institutional historical NSE equity surveillance platform combining rule-based z-score alerting, Isolation Forest anomaly detection, and analyst investigation workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
